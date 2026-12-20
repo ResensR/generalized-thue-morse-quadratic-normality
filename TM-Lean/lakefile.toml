@@ -1,0 +1,7 @@
+name = "tmcheck"
+version = "0.1.0"
+defaultTargets = ["ThueMorse"]
+
+[[lean_lib]]
+name = "ThueMorse"
+roots = ["TMAlgebra", "TMAligned", "TMBridge", "TMBudget", "TMChain", "TMCollision", "TMCompat", "TMConcrete", "TMContraction", "TMCrossing", "TMDilate", "TMDiscard", "TMEquation11", "TMError", "TMExtract", "TMFan", "TMFine", "TMGeometry", "TMJoint", "TMKernel", "TMLabel", "TMLevels", "TMLiftStep", "TMLists", "TMMarkov", "TMMixing", "TMNormalize", "TMOrbit", "TMPair", "TMPositiveRun", "TMPrefix", "TMRaw", "TMReach", "TMReadout", "TMScalar", "TMSelector", "TMShear", "TMTerminal", "TMTranslate", "TMWindows", "ThueMorse"]

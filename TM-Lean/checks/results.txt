@@ -1,0 +1,26 @@
+Padé check: all 16 prefixes passed
+Block readouts passed: 38400
+modulus, state count, first uniform length (R=3)
+3 8 3
+4 8 1
+6 16 4
+9 72 7
+10 48 6
+12 64 6
+15 192 8
+18 144 8
+20 192 10
+24 256 8
+30 384 9
+36 576 11
+48 1024 11
+Column kernel passed at depth 1
+Column kernel passed at depth 2
+Column kernel passed at depth 3
+Column kernel passed at depth 4
+Column kernel passed at depth 5
+Column kernel passed at depth 6
+Exact periodic lift comparisons: 95550
+Column separation and row directions: 87380
+Primitive row resonance through height 63 passed
+Block determinant valuations: 288672

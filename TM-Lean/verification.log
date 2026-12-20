@@ -1,0 +1,1078 @@
++ lake env lean --version 
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
++ lake build 
+✔ [3/85] Built TMContraction (1.5s)
+✔ [4/85] Built TMAlgebra (2.0s)
+✔ [5/85] Built TMKernel (1.4s)
+✔ [8/85] Built TMGeometry (2.1s)
+✔ [11/85] Built TMSelector (675ms)
+✔ [12/85] Built TMMixing (1.4s)
+✔ [13/85] Built TMWindows (1.6s)
+✔ [17/85] Built TMLists (730ms)
+✔ [19/85] Built TMScalar (1.6s)
+✔ [21/85] Built TMBridge (1.1s)
+✔ [22/85] Built TMShear (1.6s)
+✔ [24/85] Built TMChain (404ms)
+✔ [27/85] Built TMBudget (721ms)
+✔ [29/85] Built TMPositiveRun (779ms)
+✔ [31/85] Built TMFan (859ms)
+✔ [33/85] Built TMCompat (945ms)
+✔ [35/85] Built TMCrossing (931ms)
+✔ [37/85] Built TMNormalize (879ms)
+✔ [38/85] Built TMLevels (1.2s)
+✔ [41/85] Built TMJoint (1.5s)
+✔ [42/85] Built TMError (1.9s)
+✔ [45/85] Built TMTerminal (663ms)
+✔ [46/85] Built TMLabel (782ms)
+✔ [47/85] Built TMMarkov (649ms)
+✔ [48/85] Built TMOrbit (1.0s)
+✔ [53/85] Built TMLiftStep (1.0s)
+✔ [54/85] Built TMExtract (855ms)
+✔ [55/85] Built TMDiscard (734ms)
+✔ [57/85] Built TMPrefix (851ms)
+✔ [61/85] Built TMDilate (689ms)
+✔ [62/85] Built TMReadout (843ms)
+✔ [65/85] Built TMReach (606ms)
+✔ [67/85] Built TMCollision (684ms)
+✔ [68/85] Built TMFine (508ms)
+✔ [71/85] Built TMRaw (609ms)
+✔ [73/85] Built TMTranslate (714ms)
+✔ [75/85] Built TMEquation11 (517ms)
+✔ [77/85] Built TMConcrete (573ms)
+✔ [79/85] Built TMAligned (1.1s)
+✔ [81/85] Built TMPair (1.4s)
+✔ [83/85] Built ThueMorse (216ms)
+Build completed successfully (85 jobs).
++ lake env lean Audit.lean 
+'TMAlgebra.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAlgebra.periodic_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAlgebra.power_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAlgebra.negative_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAlgebra.cyclic_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAlgebra.low_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAlgebra.carry_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAlgebra.inverse_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAlgebra.inverse_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAlgebra.common_unipotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAlgebra.shear_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAlgebra.shear_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAlgebra.pade_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAlgebra.pade_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAligned.path_zip' depends on axioms: [propext]
+'TMAligned.path_length' depends on axioms: [propext]
+'TMAligned.det_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAligned.row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAligned.prefix_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAligned.path_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAligned.block_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAligned.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAligned.determinant_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAligned.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMBridge.count_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMBridge.count_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMBridge.prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMBridge.run_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMBridge.odd_sum_of_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMBridge.round_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMBridge.block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMBudget.union_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMBudget.union_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMBudget.finite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMBudget.dyadic_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMBudget.plateau_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMChain.negatives_add' depends on axioms: [propext]
+'TMChain.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMChain.blocks_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMChain.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMChain.mixing_after_negatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCollision.prefix_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCollision.good_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCollision.finite_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCompat.col_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCompat.rows_append' depends on axioms: [propext]
+'TMCompat.cols_append' depends on axioms: [propext]
+'TMCompat.row_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCompat.row_in_paths' depends on axioms: [propext, Quot.sound]
+'TMCompat.product_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCompat.run_reverse' depends on axioms: [propext, Classical.choice]
+'TMCompat.hit_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConcrete.input' depends on axioms: [propext]
+'TMConcrete.output' depends on axioms: [propext]
+'TMConcrete.height_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConcrete.height_add' does not depend on any axioms
+'TMConcrete.amplitude_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConcrete.index_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConcrete.boost_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConcrete.boost_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConcrete.den_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConcrete.denom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConcrete.denom_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConcrete.suffix_denom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConcrete.node_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConcrete.discrepancy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConcrete.dynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConcrete.local_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConcrete.local_obs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMContraction.one_step_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMContraction.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMContraction.two_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMContraction.path_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMContraction.rowTotal_nil' depends on axioms: [propext]
+'TMContraction.rowTotal_cons' depends on axioms: [propext]
+'TMContraction.crude_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMContraction.row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMContraction.row_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMContraction.det_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMContraction.det_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMContraction.det_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMContraction.inverse_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCrossing.twice_dvd_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCrossing.cong_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCrossing.div_of_cong' depends on axioms: [propext]
+'TMCrossing.div_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCrossing.step_cong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCrossing.step_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCrossing.run_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCrossing.depth_step' depends on axioms: [propext]
+'TMCrossing.prefix_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCrossing.shallow_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCrossing.div_as_scale' does not depend on any axioms
+'TMCrossing.nonshallow_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCrossing.close_of_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCrossing.near_shallow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCrossing.primitive_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCrossing.crossing_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCrossing.crossing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCrossing.final_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCrossing.final_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDilate.D_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDilate.grade_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDilate.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDilate.scale_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDilate.dynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDilate.local_bound' depends on axioms: [propext]
+'TMDilate.zero' depends on axioms: [propext]
+'TMDilate.initial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDilate.budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDiscard.row_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDiscard.rows_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDiscard.usable_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDiscard.norm_scale' depends on axioms: [propext]
+'TMDiscard.row_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDiscard.rows_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDiscard.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDiscard.norm_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDiscard.discard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEquation11.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEquation11.grid_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEquation11.count_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEquation11.equation11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMError.norm_scale' depends on axioms: [propext]
+'TMError.norm_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMError.step_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMError.step_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMError.step_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMError.step_noncontracting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMError.step_pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMError.back_snoc' depends on axioms: [propext, Quot.sound]
+'TMError.back_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMError.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMError.back_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMError.negatives_succ' depends on axioms: [propext]
+'TMError.residual_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMError.residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMError.error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMError.rounding_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMError.lift_initial' depends on axioms: [propext, Classical.choice]
+'TMError.lift_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMError.lift_local' depends on axioms: [propext]
+'TMError.y_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMError.corrected_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMError.near_corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMExtract.length_part' depends on axioms: [propext]
+'TMExtract.part_app' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMExtract.part_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMExtract.part_snoc' depends on axioms: [propext]
+'TMExtract.series_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMExtract.scalar_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMExtract.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMExtract.axis_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFan.residue_eq' depends on axioms: [propext]
+'TMFan.block_signs' depends on axioms: [propext]
+'TMFan.axis_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFan.fixed_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFan.block_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFan.fan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFan.fan_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFan.play_fan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFine.grid_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGeometry.row_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGeometry.row_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGeometry.block_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGeometry.distinct_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGeometry.col_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGeometry.column_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMJoint.Hit.seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMJoint.Hit.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMJoint.neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMJoint.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMJoint.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMJoint.window_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMJoint.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMJoint.full_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMKernel.mixed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMKernel.step_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMKernel.hits_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMKernel.no_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMKernel.hits_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMKernel.one_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMKernel.zero_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMKernel.exact_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMKernel.scaled_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLabel.labels_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLabel.cover' depends on axioms: [propext, Quot.sound]
+'TMLabel.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLabel.from_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLabel.raw_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLabel.unnormalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLabel.raw_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLevels.level_mono' depends on axioms: [propext, Quot.sound]
+'TMLevels.level_le' depends on axioms: [propext]
+'TMLevels.stays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLevels.least_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLevels.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLevels.grade_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLevels.level_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLiftStep.den_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLiftStep.error_copy' does not depend on any axioms
+'TMLiftStep.lift_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLiftStep.lift_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLiftStep.nextL_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLiftStep.nextD_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLiftStep.nextR_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLiftStep.error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLists.mem_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLists.nodup_words' depends on axioms: [propext, Quot.sound]
+'TMLists.adaptive_weighted_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLists.adaptive_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLists.adaptive_count_contexts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMarkov.total_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMarkov.path_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMarkov.total_scale' does not depend on any axioms
+'TMMarkov.markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMarkov.fixed_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMarkov.adj_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMixing.marks_start' depends on axioms: [propext]
+'TMMixing.Blocks.ordered' does not depend on any axioms
+'TMMixing.clearing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMixing.cap_persists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMixing.mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNormalize.reduce_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNormalize.signed_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNormalize.G_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNormalize.reference_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNormalize.H_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNormalize.D_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNormalize.normalized_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNormalize.same_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNormalize.normalized_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNormalize.label_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNormalize.actual_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNormalize.label_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNormalize.next_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNormalize.two_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNormalize.paired_generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMOrbit.zip_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMOrbit.exists_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMOrbit.exact_trajectory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMOrbit.radius_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMOrbit.prefix_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMOrbit.sum_doubles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMOrbit.run_doubles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMOrbit.corrected_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPair.sub_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPair.local_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPair.local_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPair.grid_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPair.from_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPositiveRun.liftSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPositiveRun.sum_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPositiveRun.run_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPrefix.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPrefix.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPrefix.zero_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPrefix.power_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPrefix.short_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPrefix.take_zip' depends on axioms: [propext]
+'TMPrefix.fixed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPrefix.rise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPrefix.bad_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRaw.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRaw.eventually_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReach.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReach.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReach.joint_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadout.inverse_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadout.inverse_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadout.low_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadout.low_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadout.low_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadout.high_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadout.den_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadout.prefix_square_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadout.high_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadout.residual_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadout.readout_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadout.radix_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadout.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadout.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadout.cyclic_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMScalar.runA_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMScalar.window_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMScalar.minus_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMScalar.triple_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMScalar.Exact.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMScalar.order_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMScalar.scalar_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMScalar.scalar_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMScalar.scalar_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMScalar.reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMScalar.skip_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMScalar.apply_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMScalar.play_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMScalar.play_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSelector.indicator_of_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSelector.indicator_of_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSelector.total_append' depends on axioms: [propext, Quot.sound]
+'TMSelector.total_mono' depends on axioms: [propext]
+'TMSelector.count_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSelector.total_budget' depends on axioms: [propext]
+'TMSelector.suffix_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSelector.first_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSelector.first_trigger_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShear.unit_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShear.det_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShear.five_shears' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShear.five_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShear.change_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShear.unipotent_generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShear.local_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShear.adjacent_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShear.odd_generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShear.odd_generation_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShear.scalar_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShear.independent_generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTerminal.grid_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTerminal.shallow_increases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTerminal.near_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTerminal.terminal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTerminal.split_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTerminal.crossing_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTranslate.state_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTranslate.state_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTranslate.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTranslate.interval_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindows.disjoint_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindows.monochromatic_sublist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindows.pairs_length' depends on axioms: [propext]
+'TMWindows.repeated_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindows.inverse_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindows.forward_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindows.visits_length' depends on axioms: [propext]
+'TMWindows.erase_loops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindows.short_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindows.fixed_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindows.translation_injective' does not depend on any axioms
+'TMWindows.generated_orbit' does not depend on any axioms
+'TMWindows.group_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindows.selected_mem' depends on axioms: [propext]
+'TMWindows.selected_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindows.selected_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindows.window_group_reachability' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Std modules: 40 public theorems audited: 345
++ lake env leanchecker --verbose TMAlgebra TMAligned ...
+replaying ThueMorse
+replaying TMWindows
+replaying TMTranslate
+replaying TMTerminal
+replaying TMShear
+replaying TMSelector
+replaying TMScalar
+replaying TMReadout
+replaying TMReach
+replaying TMRaw
+replaying TMPrefix
+replaying TMPositiveRun
+replaying TMPair
+replaying TMOrbit
+replaying TMNormalize
+replaying TMMixing
+replaying TMMarkov
+replaying TMLists
+replaying TMLiftStep
+replaying TMLevels
+replaying TMLabel
+replaying TMKernel
+replaying TMJoint
+replaying TMGeometry
+replaying TMFine
+replaying TMFan
+replaying TMExtract
+replaying TMError
+replaying TMEquation11
+replaying TMDiscard
+replaying TMDilate
+replaying TMCrossing
+replaying TMContraction
+replaying TMConcrete
+replaying TMCompat
+replaying TMCollision
+replaying TMChain
+replaying TMBudget
+replaying TMBridge
+replaying TMAligned
+replaying TMAlgebra
++ lake --packages=local-packages.json env printenv LEAN_PATH 
++ lean -o tmp/TMJensen.olean TMJensen.lean 
++ lean -o tmp/TMMathFourier.olean TMMathFourier.lean 
++ lean -o tmp/TMMathLimit.olean TMMathLimit.lean 
++ lean -o tmp/TMRunDigits.olean TMRunDigits.lean 
++ lean -o tmp/TMAnalytic.olean TMAnalytic.lean 
++ lean -o tmp/TMProduct.olean TMProduct.lean 
++ lean -o tmp/TMDouble.olean TMDouble.lean 
++ lean -o tmp/TMSpacing.olean TMSpacing.lean 
++ lean -o tmp/TMClosePair.olean TMClosePair.lean 
++ lean -o tmp/TMBlockOutput.olean TMBlockOutput.lean 
++ lean -o tmp/TMIrrational.olean TMIrrational.lean 
++ lean -o tmp/TMPlanar.olean TMPlanar.lean 
++ lean -o tmp/TMSeries.olean TMSeries.lean 
++ lean -o tmp/TMSegment.olean TMSegment.lean 
++ lean -o tmp/TMLaw.olean TMLaw.lean 
++ lean -o tmp/TMRows.olean TMRows.lean 
++ lean -o tmp/TMActual.olean TMActual.lean 
++ lean -o tmp/TMAppendix.olean TMAppendix.lean 
++ lean -o tmp/TMExclude.olean TMExclude.lean 
++ lean -o tmp/TMHeavyGrid.olean TMHeavyGrid.lean 
++ lean -o tmp/TMGenerator.olean TMGenerator.lean 
++ lean -o tmp/TMLowForm.olean TMLowForm.lean 
++ lean -o tmp/TMNormal.olean TMNormal.lean 
++ lean -o tmp/TMPhysical.olean TMPhysical.lean 
++ lean -o tmp/TMDiffusion.olean TMDiffusion.lean 
++ lean -o tmp/TMOddFiber.olean TMOddFiber.lean 
++ lean -o tmp/TMNoRun.olean TMNoRun.lean 
++ lean -o tmp/TMRealReadout.olean TMRealReadout.lean 
++ lean -o tmp/TMGridApprox.olean TMGridApprox.lean 
++ lean -o tmp/TMAllLengths.olean TMAllLengths.lean 
++ lean -o tmp/TMFiniteRule.olean TMFiniteRule.lean 
++ lean -o tmp/TMQuadForm.olean TMQuadForm.lean 
++ lean -o tmp/TMSignedBlocks.olean TMSignedBlocks.lean 
++ lean -o tmp/TMVaryNormal.olean TMVaryNormal.lean 
++ lean -o tmp/TMWeyl.olean TMWeyl.lean 
++ lean -o tmp/TMCopies.olean TMCopies.lean 
++ lean -o tmp/TMProject.olean TMProject.lean 
++ lean -o tmp/TMGridMass.olean TMGridMass.lean 
++ lean -o tmp/TMLogRun.olean TMLogRun.lean 
++ lean -o tmp/TMLowRead.olean TMLowRead.lean 
++ lean -o tmp/TMWindowsNormal.olean TMWindowsNormal.lean 
++ lean -o tmp/TMWord.olean TMWord.lean 
++ lean -o tmp/TMNecessity.olean TMNecessity.lean 
++ lean -o tmp/TMCarry.olean TMCarry.lean 
++ lean -o tmp/TMVaryLengths.olean TMVaryLengths.lean 
++ lean -o tmp/TMVaryWeyl.olean TMVaryWeyl.lean 
++ lean -o tmp/TMFourierOrbit.olean TMFourierOrbit.lean 
++ lean -o tmp/TMNearPhase.olean TMNearPhase.lean 
++ lean -o tmp/TMAlias.olean TMAlias.lean 
++ lean -o tmp/TMGridFourier.olean TMGridFourier.lean 
++ lean -o tmp/TMShared.olean TMShared.lean 
++ lean -o tmp/TMLowWord.olean TMLowWord.lean 
++ lean -o tmp/TMLowBase.olean TMLowBase.lean 
++ lean -o tmp/TMReadDigits.olean TMReadDigits.lean 
++ lean -o tmp/TMTopological.olean TMTopological.lean 
++ lean -o tmp/TMShapeCount.olean TMShapeCount.lean 
++ lean -o tmp/TMReverseWeyl.olean TMReverseWeyl.lean 
++ lean -o tmp/TMVaryOrbit.olean TMVaryOrbit.lean 
++ lean -o tmp/TMRetain.olean TMRetain.lean 
++ lean -o tmp/TMConv.olean TMConv.lean 
++ lean -o tmp/TMEnergyMix.olean TMEnergyMix.lean 
++ lean -o tmp/TMLowIntegral.olean TMLowIntegral.lean 
++ lean -o tmp/TMTransfer.olean TMTransfer.lean 
++ lean -o tmp/TMVaryTransfer.olean TMVaryTransfer.lean 
++ lean -o tmp/TMWindowTransfer.olean TMWindowTransfer.lean 
++ lean -o tmp/TMFrequency.olean TMFrequency.lean 
++ lean -o tmp/TMRowObserve.olean TMRowObserve.lean 
++ lean -o tmp/TMVaryConv.olean TMVaryConv.lean 
++ lean -o tmp/TMEnergyCell.olean TMEnergyCell.lean 
++ lean -o tmp/TMFlow.olean TMFlow.lean 
++ lean -o tmp/TMEnergy.olean TMEnergy.lean 
++ lean -o tmp/TMTag.olean TMTag.lean 
++ lean -o tmp/TMDescent.olean TMDescent.lean 
++ lean -o tmp/TMEnd.olean TMEnd.lean 
++ lean -o tmp/TMEnergyLimit.olean TMEnergyLimit.lean 
++ lean -o tmp/TMRowCap.olean TMRowCap.lean 
++ lean -o tmp/TMTower.olean TMTower.lean 
++ lean -o tmp/TMGridOccupancy.olean TMGridOccupancy.lean 
++ lean -o tmp/TMTagMass.olean TMTagMass.lean 
++ lean -o tmp/TMGridSparse.olean TMGridSparse.lean 
++ lean -o tmp/TMResonance.olean TMResonance.lean 
++ lean -o tmp/TMSqueeze.olean TMSqueeze.lean 
++ lean -o tmp/TMLongCopies.olean TMLongCopies.lean 
++ lean -o tmp/TMDecay.olean TMDecay.lean 
++ lean -o tmp/TMVaryCopies.olean TMVaryCopies.lean 
++ lean -o tmp/TMVaryDecay.olean TMVaryDecay.lean 
++ lean -o tmp/TMAxes.olean TMAxes.lean 
++ lean -o tmp/TMLowMain.olean TMLowMain.lean 
++ lean -o tmp/TMMain.olean TMMain.lean 
++ lean -o tmp/TMFull.olean TMFull.lean 
++ lean -o tmp/ThueMorseMath.olean ThueMorseMath.lean 
++ lean AuditMath.lean 
+'TMJensen.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMJensen.jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMJensen.truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMJensen.decrease_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMJensen.decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMathFourier.parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMathFourier.capped_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMathFourier.coeff_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMathFourier.atom_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMathFourier.avg_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMathFourier.freq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMathFourier.finite_fourier_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMathLimit.energy_le_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMathLimit.product_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMathLimit.collision_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMathLimit.energy_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMathLimit.collision_le_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMathLimit.energy_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMathLimit.shared_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMathLimit.energy_of_shared_path_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRunDigits.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRunDigits.extreme_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRunDigits.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAnalytic.pade_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAnalytic.pade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProduct.X_succ' depends on axioms: [propext]
+'TMProduct.X_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProduct.X_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProduct.L_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProduct.L_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProduct.approx_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProduct.approx_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProduct.approx_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProduct.radius_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProduct.finite_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProduct.radius_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProduct.tendsto_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProduct.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProduct.relative_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProduct.τ_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProduct.square_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProduct.X_add' depends on axioms: [propext]
+'TMProduct.factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDouble.incoming_iff' depends on axioms: [propext, Quot.sound]
+'TMDouble.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDouble.route_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDouble.recover_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDouble.lift_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDouble.mixed_incoming_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDouble.mixed_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDouble.mixed_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDouble.edge_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDouble.mixed_edge_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDouble.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDouble.mixed_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDouble.dyadic_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDouble.odd_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDouble.odd_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDouble.mixed_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMIrrational.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMIrrational.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMIrrational.irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMIrrational.bounded_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMIrrational.uniform_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMIrrational.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.t_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.t_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.t_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.t_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.t_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.t_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.L_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.L_reversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.square_reversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.t_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.approx_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.base_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.sign_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.signed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.τ_eq_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.digit_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.τ_eq_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSeries.continuous_τ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLaw.walk_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLaw.prefixHits_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLaw.sum_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLaw.hits_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLaw.hits_evolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLaw.path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLaw.mixedLaw_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLaw.mixed_path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLaw.odd_path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLaw.route_iff_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLaw.mixed_route_iff_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAppendix.approx_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAppendix.sharp_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAppendix.bounded_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMHeavyGrid.weight_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMHeavyGrid.weighted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMHeavyGrid.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGenerator.length_stage' depends on axioms: [propext]
+'TMGenerator.stage_prefix' depends on axioms: [propext]
+'TMGenerator.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGenerator.at_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGenerator.bit_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGenerator.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGenerator.later_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGenerator.read_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGenerator.value_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGenerator.converge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowForm.coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowForm.polynomial_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowForm.raw_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowForm.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowForm.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridApprox.approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridApprox.box_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.block_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.block_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.block_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.test_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.centered_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.sample_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.cap_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.sq_mean_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.via_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.sampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.dyadic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.upper_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.all_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAllLengths.ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFiniteRule.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFiniteRule.rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFiniteRule.missing_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFiniteRule.not_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFiniteRule.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMQuadForm.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMQuadForm.reduce_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMQuadForm.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSignedBlocks.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSignedBlocks.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSignedBlocks.approx_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSignedBlocks.word_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWeyl.emp_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWeyl.weak_of_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWeyl.weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWeyl.measurable_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWeyl.frontier_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWeyl.mass_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWeyl.emp_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWeyl.block_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWeyl.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowRead.coherent_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowRead.high_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowRead.reverse_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowRead.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowRead.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowRead.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowRead.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindowsNormal.cap_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindowsNormal.via_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindowsNormal.dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindowsNormal.upper_of_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindowsNormal.progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindowsNormal.ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindowsNormal.ap_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindowsNormal.shift_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindowsNormal.suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindowsNormal.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindowsNormal.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWord.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWord.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWord.drop_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWord.block_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWord.freq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWord.normal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNecessity.absent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNecessity.absent_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNecessity.continuous_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNecessity.continuous_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNecessity.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNecessity.uniform_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCarry.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryLengths.cap_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryLengths.via_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryLengths.dyadic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryLengths.upper_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryLengths.all_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryLengths.dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryLengths.ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowWord.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowWord.split_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowWord.digits_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowWord.block_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowWord.freq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadDigits.tail_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadDigits.tail_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadDigits.tail_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadDigits.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadDigits.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadDigits.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReadDigits.read_generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTopological.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTopological.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTopological.continuous_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTopological.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTopological.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShapeCount.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShapeCount.family_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShapeCount.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShapeCount.code_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShapeCount.code_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShapeCount.code_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowIntegral.integer_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowIntegral.stabilize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowIntegral.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowIntegral.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowIntegral.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowIntegral.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowIntegral.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTransfer.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTransfer.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTransfer.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryTransfer.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryTransfer.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryTransfer.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindowTransfer.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMWindowTransfer.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRows.parity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRows.lift_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRows.residue_eq_of_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRows.index_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRows.filtered_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRows.card_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMClosePair.cancel_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMClosePair.point_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMClosePair.point_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMClosePair.close_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSpacing.spacing_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSpacing.spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSpacing.near_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMActual.injective_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMActual.perm_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMActual.perm_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMActual.update_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMActual.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSegment.length_segment' depends on axioms: [propext]
+'TMSegment.segment_succ' depends on axioms: [propext]
+'TMSegment.count_segment' depends on axioms: [propext]
+'TMSegment.height_eq' depends on axioms: [propext]
+'TMSegment.amplitude_eq' depends on axioms: [propext]
+'TMDiffusion.wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDiffusion.law_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDiffusion.joint_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMOddFiber.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMBlockOutput.height_pow' depends on axioms: [propext]
+'TMBlockOutput.index_snoc' depends on axioms: [propext]
+'TMBlockOutput.path_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMBlockOutput.index_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMBlockOutput.low_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMBlockOutput.output_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMBlockOutput.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMExclude.periodic_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMExclude.small_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMExclude.small_implies_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMExclude.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPhysical.position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPhysical.index_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPhysical.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMPhysical.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProject.congr_of_dvd' depends on axioms: [propext]
+'TMProject.letters_map' depends on axioms: [propext]
+'TMProject.letters_snoc' depends on axioms: [propext]
+'TMProject.walk_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProject.even_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProject.odd_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProject.count_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProject.fiber_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProject.mixed_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMProject.mixed_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNoRun.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNoRun.obstruction_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNoRun.forbid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNoRun.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNoRun.sublinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRealReadout.phase_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRealReadout.phase_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRealReadout.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRealReadout.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRealReadout.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRealReadout.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRealReadout.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCopies.phase_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCopies.phase_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCopies.norm_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCopies.theta_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCopies.ratio_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCopies.pow_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCopies.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCopies.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCopies.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCopies.split_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMCopies.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAlias.lift_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAlias.gcd_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAlias.project_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAlias.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridMass.lags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridMass.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridMass.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLogRun.scale_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLogRun.logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridFourier.wave_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridFourier.wave_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridFourier.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridFourier.norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridFourier.wave_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridFourier.lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridFourier.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridFourier.lipschitz_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridFourier.discard_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryWeyl.moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryWeyl.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFourierOrbit.value_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFourierOrbit.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFourierOrbit.total_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFourierOrbit.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFourierOrbit.total_perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFourierOrbit.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFourierOrbit.branch_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFourierOrbit.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFourierOrbit.value_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNearPhase.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNearPhase.modulus_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMNearPhase.detect_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRetain.total_exchange' does not depend on any axioms
+'TMRetain.count_prefix_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRetain.act_append' depends on axioms: [propext]
+'TMRetain.keep_append' does not depend on any axioms
+'TMRetain.discard_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRetain.discarded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRetain.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShared.indicators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShared.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMShared.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConv.value_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConv.wave_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConv.real_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConv.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConv.expect_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConv.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConv.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConv.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMConv.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReverseWeyl.orbit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReverseWeyl.low_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReverseWeyl.low_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReverseWeyl.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMReverseWeyl.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryOrbit.step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryOrbit.shift_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryOrbit.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryOrbit.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryOrbit.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryOrbit.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryOrbit.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFrequency.signs_length' depends on axioms: [propext]
+'TMFrequency.signs_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFrequency.signs_add' depends on axioms: [propext]
+'TMFrequency.eventual_count' depends on axioms: [propext]
+'TMFrequency.tail_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFrequency.power_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFrequency.prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFrequency.suffix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFrequency.finite_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFrequency.uniform_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFrequency.frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRowObserve.prefix_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRowObserve.approximate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRowObserve.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyMix.icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyMix.sum_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyMix.mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyMix.total_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyMix.sum_total' depends on axioms: [propext, Quot.sound]
+'TMEnergyMix.mass_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyMix.energy_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyMix.energy_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyMix.energy_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryConv.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryConv.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryConv.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryConv.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFlow.prod_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFlow.head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFlow.prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFlow.row_nz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFlow.row_sub' depends on axioms: [propext]
+'TMFlow.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFlow.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyCell.same_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyCell.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyCell.adjacent_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyCell.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDescent.flatten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDescent.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDescent.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDescent.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnd.off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnd.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnd.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergy.translated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergy.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergy.mod_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergy.pairs_le_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergy.grid_le_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergy.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTag.label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTag.nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTower.selectSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTower.selectValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTower.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTower.later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTower.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTower.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTower.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyLimit.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyLimit.count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyLimit.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyLimit.simplify_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyLimit.grid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyLimit.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyLimit.near_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMEnergyLimit.atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRowCap.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRowCap.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRowCap.first_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMRowCap.at_most_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridOccupancy.real_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridOccupancy.same_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridOccupancy.rev_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridOccupancy.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridOccupancy.visits_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridOccupancy.expect_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMTagMass.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridSparse.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMGridSparse.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMResonance.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMResonance.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMResonance.budget' depends on axioms: [propext]
+'TMResonance.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSqueeze.sample_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSqueeze.sample_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSqueeze.scale_events' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSqueeze.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSqueeze.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMSqueeze.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLongCopies.cut_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLongCopies.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLongCopies.copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLongCopies.cut_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLongCopies.gap_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLongCopies.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLongCopies.of_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLongCopies.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDecay.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDecay.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDecay.pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMDecay.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryCopies.cut_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryCopies.gap_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryCopies.of_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryCopies.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryDecay.pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMVaryDecay.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAxes.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMAxes.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowMain.approx_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowMain.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowMain.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowMain.prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMLowMain.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMain.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMain.uniform_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMain.count_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMain.normal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMain.generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMain.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMMain.classical_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFull.marginals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TMFull.low_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Math modules: 90 public theorems audited: 498
++ lean Acceptance.lean 
+def TMGenerator.stage : (ℕ → Bool) → ℕ → List Bool :=
+fun ε x => Nat.brecOn x (TMGenerator.stage._f ε)
+def TMGenerator.bit : (ℕ → Bool) → ℕ → Bool :=
+fun ε n => (TMGenerator.stage ε n)[n]
+def TMGenerator.read : ℕ → (ℕ → Bool) → ℝ :=
+fun b ε => ∑' (n : ℕ), ↑(TMGenerator.bit ε n).toNat / ↑b ^ (n + 1)
+def TMNormal.Normal : ℕ → ℝ → Prop :=
+fun b x => ∀ (l w : ℕ), w < b ^ l → Tendsto (TMNormal.freq b x l w) atTop (𝓝 (1 / ↑b ^ l))
+def TMWord.wordFreq : ℕ → ℝ → ℕ → ℕ → ℕ → ℝ :=
+fun b x l w N => ↑{j ∈ Finset.range N | ∀ t < l, TMNormal.block b x (j + t) 1 = w / b ^ (l - 1 - t) % b}.card / ↑N
+def TMLowBase.Image : ℕ → (ℕ → Bool) → ℤ → ℤ → ℤ → ℤ → (ℕ → ℤ) → Prop :=
+fun b ε A B C D z =>
+  TMLowRead.Coherent b z ∧ ∀ (n : ℕ), ↑b ^ n ∣ D * z n - (A * TMLowForm.raw b ε n ^ 2 + B * TMLowForm.raw b ε n + C)
+def TMLowWord.wordFreq : ℕ → (ℕ → ℤ) → ℕ → ℕ → ℕ → ℝ :=
+fun b z l w N => ↑{j ∈ Finset.range N | ∀ t < l, z (j + t + 1) / ↑b ^ (j + t) % ↑b = ↑(w / b ^ t % b)}.card / ↑N
+TMMain.generated {b : ℕ} (hb : 2 ≤ b) (ε : ℕ → Bool) (a d c : ℚ) (ha : a ≠ 0) :
+  (∀ (l w : ℕ),
+      w < b ^ l → Tendsto (TMWord.wordFreq b (TMNormal.quad a d c (TMGenerator.read b ε)) l w) atTop (𝓝 (1 / ↑b ^ l))) ↔
+    ∀ (n : ℕ), ∃ k ≥ n, ε k = true
+TMMain.square {b : ℕ} (hb : 2 ≤ b) (ε : ℕ → Bool) :
+  TMNormal.Normal b (TMGenerator.read b ε ^ 2) ↔ ∀ (n : ℕ), ∃ k ≥ n, ε k = true
+TMMain.classical_square {b : ℕ} (hb : 2 ≤ b) : TMNormal.Normal b ((TMGenerator.read b fun x => true) ^ 2)
+TMMain.uniform_iff {b : ℕ} (hb : 2 ≤ b) (E : Set (ℕ → Bool)) (a d c : ℚ) (ha : a ≠ 0) :
+  TMTopological.Uniform b E a d c ↔ ∀ ε ∈ closure E, TMIrrational.Infinite ε
+TMFull.marginals {b : ℕ} (hb : 2 ≤ b) (K : Set (ℕ → Bool)) (hc : IsCompact K)
+  (hi : ∀ ε ∈ K, ∀ (n : ℕ), ∃ k ≥ n, ε k = true) (a d c : ℚ) (ha : a ≠ 0) (A B C D : ℤ) (hA : A ≠ 0) (hD : D ≠ 0)
+  (l w : ℕ) (hw : w < b ^ l) (δ : ℝ) (hd : 0 < δ) :
+  (∀ᶠ (N : ℕ) in atTop,
+      ∀ ε ∈ K,
+        |TMWord.wordFreq b (TMNormal.quad a d c (TMGenerator.read b ε)) l w N - 1 / ↑b ^ l| < δ ∧
+          ∀ (z : ℕ → ℤ), TMLowBase.Image b ε A B C D z → |TMLowWord.wordFreq b z l w N - 1 / ↑b ^ l| < δ) ∧
+    ∀ ε ∈ K,
+      (∃ z, TMLowBase.Image b ε A B C D z) ↔
+        ∀ (n : ℕ), ↑(D.gcd (↑b ^ n)) ∣ A * TMLowForm.raw b ε n ^ 2 + B * TMLowForm.raw b ε n + C
+TMFull.low_square {b : ℕ} (hb : 2 ≤ b) (ε : ℕ → Bool) (hi : ∀ (n : ℕ), ∃ k ≥ n, ε k = true) (l w : ℕ) (hw : w < b ^ l) :
+  Tendsto (TMLowWord.wordFreq b (fun n => TMLowForm.raw b ε n ^ 2) l w) atTop (𝓝 (1 / ↑b ^ l))
+Exporting all audited theorems including TMMain.generated TMMain.square TMMain.classical_square TMMain.uniform_iff TMMain.count_iff TMFull.marginals TMFull.low_square
++ leanexport ThueMorseMath ThueMorse -- TMJensen.triangle TMJensen.jensen ...
+Export bytes: 381139589
++ con-ron --verified --jobs=3 tmp/all.ndjson 
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 54032 declarations (--verified)
++ con-leche --verified --jobs=3 tmp/all.ndjson 
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: stats: phases: parse 1.3s (index 0.0s), check 18.9s
+con-leche: stats: check pool: 18.898s wall, 3 workers, 54032 records, busy 56.434s (99.5%); tail 0.091s after the last start, 3 busy then, 0.080s worker-time in it (29.3%)
+con-leche: stats: peak RSS 0.47 GiB
+con-leche: accepted 54032 declarations (--verified)
+All requested checks passed.
